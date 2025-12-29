@@ -1,73 +1,53 @@
-# Welcome to your Lovable project
+# Welcome to Marjuk's Portfolio
 
-## Project info
+## Project Info
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**Repository**: [https://github.com/Marjuk06/my-portfolio](https://github.com/Marjuk06/my-portfolio)
 
-## How can I edit this code?
+<br>
 
-There are several ways of editing your application.
+<h2 style="color: #61dafb;">How to Run This Project Locally</h2>
 
-**Use Lovable**
+If you want to run this portfolio on your own machine, follow these steps:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+**Prerequisites**
+You need Node.js & npm installed.
 
-Changes made via Lovable will be committed automatically to this repo.
+**Installation Steps**
 
-**Use your preferred IDE**
+```
+# Step 1: Clone the repository
+git clone [https://github.com/Marjuk06/my-portfolio.git](https://github.com/Marjuk06/my-portfolio.git)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+# Step 2: Navigate to the project directory
+cd my-portfolio
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+# Step 3: Install dependencies (using legacy peer deps for React 19 compatibility)
+npm install --legacy-peer-deps
 
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Step 4: Start the development server
 npm run dev
 ```
+<h2 style="color: #61dafb;">Technologies Used</h2>
 
-**Edit a file directly in GitHub**
+<div align="center">
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Shadcn](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 
-**Use GitHub Codespaces**
+</div>
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+<h2 style="color: #61dafb;">Deployment</h2>
 
-## What technologies are used for this project?
+* This project is ready to be deployed on Vercel or Netlify.
 
-This project is built with:
+* Push your latest changes to GitHub.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+* Connect your repository to Vercel/Netlify.
 
-## How can I deploy this project?
+* The build settings should automatically detect Vite.
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+![Created by Marjuk](https://img.shields.io/badge/Created%20by-Marjuk-blue?style=for-the-badge&logo=appveyor)
